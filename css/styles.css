@@ -1,0 +1,140 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-family: "Stack Sans Headline", sans-serif;
+  font-size: 2rem;
+  color: #fdfffe;
+  background-color: #285d4d;
+
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+header,
+footer {
+  background-color: #1b4035;
+  width: 100%;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  width: 150px;
+  height: auto;
+}
+
+.nav-list ul,
+a {
+  color: #fdfffe;
+  text-decoration: none;
+  text-align: center;
+  list-style: none;
+}
+
+.nav-footer ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-footer img {
+  width: 60px;
+  height: auto;
+}
+
+main {
+  width: 80%;
+  margin: auto;
+
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h1 {
+  font-size: 4rem;
+  font-weight: 500;
+}
+
+h2 {
+  font-size: 3rem;
+  font-weight: 500;
+  margin: 2rem 0;
+}
+
+h3 {
+  font-size: 2.5rem;
+  font-weight: 400;
+  margin: 1rem 0;
+}
+
+p {
+  width: 80%;
+  font-size: 2rem;
+  font-weight: 100;
+}
+
+.contenedor-tarjetas {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  background-color: #000000;
+  width: 30rem;
+  padding: 2rem;
+  margin: 1rem;
+  overflow: hidden;
+  border-radius: 1rem;
+}
+
+.card img {
+  width: 100%;
+  height: 20rem;
+}
+
+.btn {
+  border: none;
+  font-size: 1.8rem;
+  font-weight: 100;
+  padding: 0.5rem;
+  margin: 1rem 0;
+  border-radius: 1rem;
+  cursor: pointer;
+}
+
+.form-contacto {
+  background-color: #1b4035;
+  border-radius: 1rem;
+  width: 100%;
+  max-width: 40rem;
+  padding: 1rem;
+  margin-top: 2rem;
+}
+
+.grupo-input {
+  display: flex;
+  flex-direction: column;
+  margin-top: 2rem;
+}
+
+@media (max-width: 600px) {
+  header,
+  footer {
+    flex-direction: column;
+  }
+}
