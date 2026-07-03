@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1",
+    "nombre": "Procesador AMD Ryzen 9 9950X",
+    "precio": "900.000",
+    "img": "images/Procesador AMD Ryzen 9 9950X.jpg"
+  },
+  {
+    "id": "2",
+    "nombre": "Procesador Intel Core i9 14900K",
+    "precio": "700.000",
+    "img": "images/Procesador Intel Core i9 14900K.jpg"
+  },
+  {
+    "id": "3",
+    "nombre": "Mother asus X670E HERO AM5",
+    "precio": "950.000",
+    "img": "images/Mother ASUS ROG CROSSHAIR X670E HERO AM5.jpg"
+  },
+  {
+    "id": "4",
+    "nombre": "Mother asus tuf gaming B760M-PLUS",
+    "precio": "320.000",
+    "img": "images/Mother ASUS TUF GAMING B760M-PLUS WIFI II 12_13_14th Gen LGA1700 DDR5.jpg"
+  },
+  {
+    "id": "5",
+    "nombre": "Gigabyte GeForce GTX 1050 Ti OC",
+    "precio": "700.000",
+    "img": "images/Gigabyte GeForce GTX 1050 Ti OC.jpg"
+  },
+  {
+    "id": "6",
+    "nombre": "Memoria ram DDR5 16GB 6400MHz",
+    "precio": "$400.000",
+    "img": "images/Memoria Team DDR5 16GB 6400MHz T-Force Vulcan Black CL32.jpg"
+  }
+]
